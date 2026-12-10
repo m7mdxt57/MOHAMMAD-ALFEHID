@@ -14,6 +14,15 @@ I build things that sense, decide, and move: Arduino-based automation, mechanica
 
 ---
 
+## 🚧 Currently working on
+
+| Project | Status | What it is |
+|---|---|---|
+| [**Smart Parking System**](projects/smart-parking-system) | In progress | Automated rotary parking model: belt-driven pallet carousel, photoelectric sensors, and a servo gate. 84 custom 3D-printed parts (Industrial Automation final project) |
+| **Graduation Project** | In progress | Details coming soon |
+
+---
+
 ## 🔧 Featured projects
 
 | Project | What it is | Tools |

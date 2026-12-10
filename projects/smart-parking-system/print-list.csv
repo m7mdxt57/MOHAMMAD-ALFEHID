@@ -1,0 +1,27 @@
+file,qty,infill,supports
+3D-00_test_coupon,1,100%,no
+3D-01_GT2_drive_wheel_285T,2,60%,YES - build plate only (under the web)
+3D-02_GT2_idler_wheel_285T_608,2,60%,YES - build plate only (under the web)
+3D-03_belt_clamp_plate,12,100%,no
+3D-04_carrier_triangle,11,100%,no
+3D-04b_carrier_triangle_HOME,1,100%,no
+3D-05_pallet_hanger,12,40%,no
+3D-07_pillow_block_608,2,60%,no
+3D-08_idler_spacer,2,40%,no
+3D-09_coupling_8_to_5D,1,100%,no
+3D-10_entry_ramp,1,20%,no
+3D-10b_motor_mount_tower,1,50%,YES - tree/normal
+3D-11a_tower_portal_left,2,30%,no
+3D-11b_tower_portal_right,2,30%,no
+3D-12_tower_ladder_lower,2,30%,no
+3D-13a_tower_ladder_upper_A,2,30%,no
+3D-13b_tower_ladder_upper_B,2,30%,no
+3D-14a_tie_bar_half1,2,30%,no
+3D-14b_tie_bar_half2,2,30%,no
+3D-15_E3F_post_entry,1,40%,no
+3D-15b_E3F_post_overhang,1,40%,no
+3D-16_gate_servo_post,1,40%,no
+3D-17_electronics_tray,1,30%,no
+3D-18_pallet_side_rail,12,30%,no
+3D-19_pallet_end_stop,6,30%,no
+TOTAL,84,,
