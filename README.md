@@ -18,8 +18,8 @@ I build things that sense, decide, and move: Arduino-based automation, mechanica
 
 | Project | Status | What it is |
 |---|---|---|
-| [**Smart Parking System**](projects/smart-parking-system) | In progress | Automated rotary parking model: belt-driven pallet carousel, photoelectric sensors, and a servo gate. 84 custom 3D-printed parts (Industrial Automation final project) |
-| **Graduation Project** | In progress | Details coming soon |
+| [**Autonomous Turf Mower Robot**](projects/graduation-project-turf-mower) | In progress (design phase) | Graduation project, team of 3: autonomous football-field mower with RTK-GPS navigation, ROS 2, four-wheel steering, and a docking station |
+| [**Smart Parking System**](projects/smart-parking-system) | In progress | Automated rotary parking model: belt-driven pallet carousel, photoelectric sensors, and a servo gate. 84 3D-printed parts plus laser-cut plates (Industrial Automation final project) |
 
 ---
 
