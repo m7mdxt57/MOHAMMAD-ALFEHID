@@ -19,7 +19,7 @@ I build things that sense, decide, and move: Arduino-based automation, mechanica
 | Project | Status | What it is |
 |---|---|---|
 | [**Autonomous Turf Mower Robot**](projects/graduation-project-turf-mower) | In progress (design phase) | Graduation project, team of 3: autonomous football-field mower with RTK-GPS navigation, ROS 2, four-wheel steering, and a docking station |
-| [**Smart Parking System**](projects/smart-parking-system) | In progress | Automated rotary parking model: belt-driven pallet carousel, photoelectric sensors, and a servo gate. 84 3D-printed parts plus laser-cut plates (Industrial Automation final project) |
+| [**Smart Parking System**](projects/smart-parking-system) | In progress | PLC-controlled rotary parking model: belt-driven pallet carousel, photoelectric sensors, and a servo gate. 84 3D-printed parts plus laser-cut plates (Industrial Automation final project) |
 
 ---
 
@@ -74,7 +74,7 @@ Currently taking: Graduation Project, Machine Learning for Engineering, Industri
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 - **Engineering:** sensors & actuators, relay control, control systems, CAD/CAM & CNC toolpaths, technical drawing, MEP systems
-- **Programming:** C++ (Arduino), Python (OOP, file handling)
+- **Programming:** C++ (Arduino), Python (OOP, file handling), PLC programming (in progress)
 - **Lab:** digital multimeter, oscilloscope, DC power supplies, circuit measurements
 - **Professional:** technical report writing, teamwork, problem solving, time management
 - **Languages:** Arabic (native), English (advanced)
