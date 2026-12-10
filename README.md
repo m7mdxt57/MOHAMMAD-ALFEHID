@@ -19,7 +19,7 @@ I build things that sense, decide, and move: Arduino-based automation, mechanica
 | Project | What it is | Tools |
 |---|---|---|
 | [**Smart Mosque Lighting System**](projects/smart-mosque-lighting) | Motion-activated lighting prototype that switches lights off after an idle period to save energy (team of 4) | Arduino Uno, PIR sensor, 4-channel relay, C++ |
-| [**Mechanical CAD Drawings**](projects/mechanical-cad-drawings) | Part models with dimensioned detail and assembly drawings: knuckle joint, support/pin/hinge assembly, slider mechanism | Autodesk Inventor, Autodesk Fusion |
+| [**Mechanical CAD & CAM**](projects/mechanical-cad-drawings) | Detail and assembly drawings (knuckle joint, support/pin/hinge, slider mechanism) plus CNC milling programs for the mechanism's three parts | Autodesk Inventor, Fusion (CAD + CAM) |
 | [**Python Programming (OOP)**](projects/python-programming) | Menu-driven shopping cart, score analysis from files, and class inheritance, as runnable scripts | Python |
 | [**Smart Wheelchair (Concept)**](projects/smart-wheelchair-concept) | Concept design for a self-navigating hospital wheelchair with thermal obstacle detection and an app (team of 4) | System design, sensors, Canva |
 
@@ -31,6 +31,8 @@ I build things that sense, decide, and move: Arduino-based automation, mechanica
 ---
 
 ## 💼 Experience
+
+[**Full write-up with site photos →**](projects/cooperative-training)
 
 **Mechatronics Engineering Trainee · Modern Building Leaders (MBL)** · Jan 2026 – May 2026
 Makkah SEVEN Entertainment Project (PIF) · HRDF on-the-job training
@@ -62,7 +64,7 @@ Currently taking: Graduation Project, Machine Learning for Engineering, Industri
 ![Autodesk Fusion](https://img.shields.io/badge/Autodesk%20Fusion-F26722?style=for-the-badge&logo=autodesk&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-- **Engineering:** sensors & actuators, relay control, control systems, CAD/CAM, technical drawing, MEP systems
+- **Engineering:** sensors & actuators, relay control, control systems, CAD/CAM & CNC toolpaths, technical drawing, MEP systems
 - **Programming:** C++ (Arduino), Python (OOP, file handling)
 - **Lab:** digital multimeter, oscilloscope, DC power supplies, circuit measurements
 - **Professional:** technical report writing, teamwork, problem solving, time management
